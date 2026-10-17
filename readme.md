@@ -3,7 +3,7 @@
 *College Final-Year Project*
 
 ---
-
+[![Live Demo](https://img.shields.io/badge/Live-Demo-success)](https://mama-follow.onrender.com)
 ## 1. Project Overview & Abstract
 
 **MamaFollow** is an evidence-based pregnancy care and monitoring web application created to assist expectant mothers throughout the 40 weeks of gestation. The platform combines clinical due date estimation algorithms (**Naegele's Rule**), developmental milestone tracking, personalized nutrition and safe exercise guidance, clinical appointment management, and daily medication reminders into an intuitive, maternal-themed web interface.
